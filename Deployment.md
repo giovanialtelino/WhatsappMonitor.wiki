@@ -24,5 +24,6 @@ Now it's the easy part, just open your terminal in the folder were the files are
 The -d will allow you to close your terminal without shutting down the system. If you need to take it down later just type "docker compose down".
 Keep in mind that the files would still be in the system, if you also want to remove your PostgreSQL data you must remove the folder which you defined in docker-compose.yml.
 
+And also, the first time you run it with compose, it may take a while, because it will download the dotnet-core sdk (since the project is published inside docker) and runtime and also the postgresql image.
 
 

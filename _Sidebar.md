@@ -1,4 +1,4 @@
-[Home] (https://github.com/giovanialtelino/WhatsappMonitor/wiki)
+[Home](https://github.com/giovanialtelino/WhatsappMonitor/wiki)
 
 [Deployment](https://github.com/giovanialtelino/WhatsappMonitor/wiki/Deployment)
 

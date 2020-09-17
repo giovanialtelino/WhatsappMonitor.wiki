@@ -1,7 +1,5 @@
 Welcome to the WhatsappMonitor wiki!
 
-Functionalities.
+[Deployment](https://github.com/giovanialtelino/WhatsappMonitor/wiki/Deployment).  
 
-How to deploy.
-
-
+[Functionality](https://github.com/giovanialtelino/WhatsappMonitor/wiki/Functionalities).
